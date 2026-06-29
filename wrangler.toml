@@ -1,0 +1,16 @@
+# Wrangler Configuration for deployment to Cloudflare Workers
+name = "telegram-payment-api"
+main = "index.js"
+compatibility_date = "2024-04-01"
+
+# Environment Variables
+[vars]
+CASHFREE_SANDBOX = "true"
+IMAGEKIT_PUBLIC_KEY = "your_imagekit_public_key"
+IMAGEKIT_URL_ENDPOINT = "https://ik.imagekit.io/your_id"
+
+# [Optional] KV Namespace binding for persistent order status
+# Create a namespace: `npx wrangler kv:namespace create PAYMENTS_KV`
+# [[kv_namespaces]]
+# binding = "PAYMENTS_KV"
+# id = "place_your_kv_namespace_id_here"
